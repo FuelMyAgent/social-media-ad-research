@@ -1,14 +1,14 @@
 {
   "name": "social-media-ad-research",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Research competitors' ads and social content from your AI agent: search the Meta (Facebook and Instagram), TikTok, LinkedIn and Google ad libraries, YouTube videos, channels and transcripts, Instagram's trending Reels, Threads and LinkedIn company posts, Reddit discussions, Google News coverage and link-in-bio pages. Find the longest-running ads, compare creatives and offers, mine pain points and customer language from comments, and export CSV. Pay per result on your Apify account.",
   "author": {
-    "name": "Imzlab Technologies",
-    "email": "info@imzlab.com",
-    "url": "https://imzlab.com"
+    "name": "FuelMyAgent",
+    "email": "info@fuelmyagent.com",
+    "url": "https://fuelmyagent.com"
   },
-  "homepage": "https://github.com/afzalbuilds/social-media-ad-research#readme",
-  "repository": "https://github.com/afzalbuilds/social-media-ad-research",
+  "homepage": "https://github.com/FuelMyAgent/social-media-ad-research#readme",
+  "repository": "https://github.com/FuelMyAgent/social-media-ad-research",
   "license": "MIT",
   "keywords": [
     "ad library",
@@ -40,7 +40,7 @@
     "displayName": "Social Media & Ad Research",
     "shortDescription": "Competitor ads, social posts",
     "longDescription": "Research competitors' ads and social content from your AI agent: search the Meta (Facebook and Instagram), TikTok, LinkedIn and Google ad libraries, YouTube videos, channels and transcripts, Instagram's trending Reels, Threads and LinkedIn company posts, Reddit discussions, Google News coverage and link-in-bio pages. Find the longest-running ads, compare creatives and offers, mine pain points and customer language from comments, and export CSV. Pay per result on your Apify account. Includes 4 skills (audience-insights, competitor-ad-research, social-content-research, social-research-cost-estimate) and Apify's hosted MCP server limited to Imzlab's Actors. After installing, run `codex mcp login social-research` to sign in to Apify in the browser.",
-    "developerName": "Imzlab Technologies",
+    "developerName": "FuelMyAgent",
     "category": "Data & Analytics",
     "capabilities": [
       "Read"
@@ -50,9 +50,9 @@
       "Top YouTube videos about espresso machine reviews this year, with views.",
       "What do people on Reddit complain about with budget espresso machines?"
     ],
-    "websiteURL": "https://github.com/afzalbuilds/social-media-ad-research#readme",
-    "privacyPolicyURL": "https://imzlab.com/privacy#social-research",
-    "termsOfServiceURL": "https://imzlab.com/terms#social-research",
+    "websiteURL": "https://github.com/FuelMyAgent/social-media-ad-research#readme",
+    "privacyPolicyURL": "https://fuelmyagent.com/privacy#social-research",
+    "termsOfServiceURL": "https://fuelmyagent.com/terms#plugins",
     "brandColor": "#5C1F4F",
     "logo": "./assets/icon.png",
     "composerIcon": "./assets/icon.png"

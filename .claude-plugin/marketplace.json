@@ -1,10 +1,10 @@
 {
   "name": "imzlab-social-research",
   "owner": {
-    "name": "Imzlab Technologies",
-    "email": "info@imzlab.com"
+    "name": "FuelMyAgent",
+    "email": "info@fuelmyagent.com"
   },
-  "description": "Imzlab Technologies plugins for Claude: social media and ad library research.",
+  "description": "FuelMyAgent plugins for Claude: social media and ad library research.",
   "plugins": [
     {
       "name": "social-media-ad-research",

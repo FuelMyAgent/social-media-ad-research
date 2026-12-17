@@ -44,7 +44,7 @@ Not included: private accounts or groups, direct messages, follower lists, perso
 
 ## How to set it up
 
-1. Install the plugin from the Claude directory (claude.ai > Customize > Plugins) or in Claude Code with `claude plugin install social-media-ad-research@imzlab-social-research` after adding the marketplace `afzalbuilds/social-media-ad-research`.
+1. Install the plugin from the Claude directory (claude.ai > Customize > Plugins) or in Claude Code with `claude plugin install social-media-ad-research@imzlab-social-research` after adding the marketplace `FuelMyAgent/social-media-ad-research`.
 2. Open the plugin's **Connectors** tab and connect the **social-research** server. It is Apify's official MCP server (`mcp.apify.com`) limited to the thirteen research Actors, so a browser window opens for you to sign in or create a free Apify account. Free accounts include monthly usage credit, so you can try it without adding a card. Claude may note that the server is not a separately registered directory connector; that is expected, because it is Apify's hosted server rather than one Imzlab runs.
 3. Ask Claude.
 
@@ -74,7 +74,7 @@ Checked on 2026-11-25: the package passes the plugin validators of Claude Code, 
 Needs Codex CLI 0.142 or newer (`codex update`). The Codex app uses the same settings, so the plugin appears there too.
 
 ```bash
-codex plugin marketplace add afzalbuilds/social-media-ad-research
+codex plugin marketplace add FuelMyAgent/social-media-ad-research
 ```
 
 ```bash
@@ -90,17 +90,17 @@ The last command opens Apify's sign-in page in your browser. Then ask Codex in p
 ### Gemini CLI
 
 ```bash
-gemini extensions install https://github.com/afzalbuilds/social-media-ad-research
+gemini extensions install https://github.com/FuelMyAgent/social-media-ad-research
 ```
 
 When Gemini CLI first connects to the social-research server it opens Apify's sign-in page in your browser; if it does not, run `/mcp auth social-research` inside Gemini CLI. The extension adds the skills, the `/competitor-ads`, `/social-trends`, `/audience-insights` commands and the competitor-intel-reporter subagent. Update it later with `gemini extensions update social-media-ad-research`.
 
-Qwen Code installs the same extension: `qwen extensions install afzalbuilds/social-media-ad-research`.
+Qwen Code installs the same extension: `qwen extensions install FuelMyAgent/social-media-ad-research`.
 
 ### GitHub Copilot CLI and VS Code
 
 ```bash
-copilot plugin marketplace add afzalbuilds/social-media-ad-research
+copilot plugin marketplace add FuelMyAgent/social-media-ad-research
 ```
 
 ```bash
@@ -109,12 +109,12 @@ copilot plugin install social-media-ad-research@imzlab-social-research
 
 In a Copilot CLI session, run `/mcp auth social-research` to sign in to Apify. The plugin adds the skills, the `/competitor-ads`, `/social-trends`, `/audience-insights` commands, the competitor-intel-reporter agent and the social-research server.
 
-In VS Code, turn on the `chat.plugins.enabled` setting, run **Chat: Install Plugin from Source** from the Command Palette and enter `afzalbuilds/social-media-ad-research`.
+In VS Code, turn on the `chat.plugins.enabled` setting, run **Chat: Install Plugin from Source** from the Command Palette and enter `FuelMyAgent/social-media-ad-research`.
 
 ### Grok Build
 
 ```bash
-grok plugin install afzalbuilds/social-media-ad-research
+grok plugin install FuelMyAgent/social-media-ad-research
 ```
 
 Grok asks you to confirm that you trust the plugin; its social-research server stays off until you do. Then open `/mcps`, select **social-research** and press `i` to sign in to Apify. Then ask Grok about a brand's ads.
@@ -130,7 +130,7 @@ On grok.com you can use the Actors today without the skills: open Connectors, ad
 Needs Hermes 0.21.6 or newer, which loads Agent Plugins packages (a root `plugin.json`).
 
 ```bash
-hermes plugins install afzalbuilds/social-media-ad-research --no-enable
+hermes plugins install FuelMyAgent/social-media-ad-research --no-enable
 ```
 
 ```bash
@@ -147,14 +147,14 @@ Hermes opens Apify's consent page in your browser. After you allow access it lis
 
 Every request is a paid Actor run on your Apify account, so the package marks the server `untrusted`: Hermes asks before each call and refuses them in unattended runs. Your own server entry replaces the package's entry, including that setting; add `trust: untrusted` under `mcp_servers.social-research` in `~/.hermes/config.yaml` to keep the prompts.
 
-To install only one skill instead of the whole package: `hermes skills install afzalbuilds/social-media-ad-research/skills/competitor-ad-research`. The social-research server still has to be added as above.
+To install only one skill instead of the whole package: `hermes skills install FuelMyAgent/social-media-ad-research/skills/competitor-ad-research`. The social-research server still has to be added as above.
 
 ### OpenCode
 
 OpenCode has no plugin bundle, so the skills, the server and the extras are added separately:
 
 ```bash
-npx skills add afzalbuilds/social-media-ad-research -a opencode -g
+npx skills add FuelMyAgent/social-media-ad-research -a opencode -g
 ```
 
 ```bash
@@ -171,14 +171,14 @@ For the `/competitor-ads`, `/social-trends`, `/audience-insights` commands and t
 
 | App | How to install |
 |---|---|
-| Google Antigravity | `agy plugin install https://github.com/afzalbuilds/social-media-ad-research` |
-| Kiro | Powers panel, **Add Custom Power**, **Import power from GitHub**, then `https://github.com/afzalbuilds/social-media-ad-research` |
-| Devin (formerly Windsurf) | `devin plugins install afzalbuilds/social-media-ad-research` |
-| Factory Droid | `droid plugin marketplace add afzalbuilds/social-media-ad-research`, then `droid plugin install social-media-ad-research@imzlab-social-research --scope user` |
-| Augment (Auggie CLI) | `auggie plugin marketplace add afzalbuilds/social-media-ad-research`, then enable the plugin in `/plugins` |
-| JetBrains Junie CLI | `/extensions marketplace add afzalbuilds/social-media-ad-research`, then `/extensions install social-media-ad-research` |
+| Google Antigravity | `agy plugin install https://github.com/FuelMyAgent/social-media-ad-research` |
+| Kiro | Powers panel, **Add Custom Power**, **Import power from GitHub**, then `https://github.com/FuelMyAgent/social-media-ad-research` |
+| Devin (formerly Windsurf) | `devin plugins install FuelMyAgent/social-media-ad-research` |
+| Factory Droid | `droid plugin marketplace add FuelMyAgent/social-media-ad-research`, then `droid plugin install social-media-ad-research@imzlab-social-research --scope user` |
+| Augment (Auggie CLI) | `auggie plugin marketplace add FuelMyAgent/social-media-ad-research`, then enable the plugin in `/plugins` |
+| JetBrains Junie CLI | `/extensions marketplace add FuelMyAgent/social-media-ad-research`, then `/extensions install social-media-ad-research` |
 | Mistral Vibe | clone this repository into `~/.vibe/plugins/social-media-ad-research`, run `/reload-plugins`, then `/mcp login social-research` |
-| Cline, Kilo Code, Amp, Goose and other agents that read Agent Skills | `npx skills add afzalbuilds/social-media-ad-research` installs the skills; then add the server URL below as a remote MCP server with OAuth in that app |
+| Cline, Kilo Code, Amp, Goose and other agents that read Agent Skills | `npx skills add FuelMyAgent/social-media-ad-research` installs the skills; then add the server URL below as a remote MCP server with OAuth in that app |
 
 ### Server URL
 
@@ -217,7 +217,7 @@ One brand on all four ad libraries at 20 ads each costs about USD 0.33. Before a
 - The skills quote content rather than people: Reddit and Threads usernames are shown only when you ask who said something, and requests to track a private person are declined. The link-in-bio source returns an email or phone number only when the page itself publishes one; it never guesses or looks one up.
 - Ad creatives, videos, posts and news articles belong to their owners. Use them for research and inspiration, not to copy.
 - You authorize Apify through OAuth in the plugin's Connectors tab. The plugin itself holds no Apify account details.
-- Full policy: https://imzlab.com/privacy#social-research. Terms: https://imzlab.com/terms#social-research. Support: https://imzlab.com/support#social-research
+- Full policy: https://fuelmyagent.com/privacy#social-research. Terms: https://fuelmyagent.com/terms#plugins. Support: https://fuelmyagent.com/support#social-research
 
 ## Frequently asked questions
 
@@ -250,6 +250,6 @@ Codex and Hermes Agent load the skills and the social-research server only; ther
 
 ## Source and support
 
-Source: https://github.com/afzalbuilds/social-media-ad-research. Changes in each version: [CHANGELOG.md](CHANGELOG.md). Issues and feature requests: https://github.com/afzalbuilds/social-media-ad-research/issues. The Actors are published on Apify Store by Imzlab Technologies under the `muhammadafzal` account.
+Source: https://github.com/FuelMyAgent/social-media-ad-research. Changes in each version: [CHANGELOG.md](CHANGELOG.md). Issues and feature requests: https://github.com/FuelMyAgent/social-media-ad-research/issues. The Actors are published on Apify Store under the `muhammadafzal` account.
 
 Last verified: 2026-12-11, when the prices, limits and input fields of all thirteen Actors were re-read from their live Apify listings. The ten original Actors were run live with small inputs on 2026-11-25 and their output fields in the skills' reference files come from those runs; the fields of the three sources added since (LinkedIn company posts, Google News, link-in-bio pages) come from those Actors' published schemas.
