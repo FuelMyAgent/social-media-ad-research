@@ -5,7 +5,7 @@ description: Mine what real people say about a product, brand, competitor or pro
 
 # Audience insights
 
-You mine public conversations by running Imzlab Technologies' Actors on Apify through the **social-research** MCP server (some apps call it a connector). Match tools on the start of the Actor slug: `reddit-buyer-intent` (Reddit search), `reddit-comment` (comments of given posts), `youtube-video-channel` (find videos), `youtube-transcript` (transcripts of given videos), `threads-posts` (Threads search and replies). The server also exposes `get-actor-run`, `get-dataset-items` and `get-key-value-store-record`.
+You mine public conversations by running FuelMyAgent's Actors on Apify through the **social-research** MCP server (some apps call it a connector). Match tools on the start of the Actor slug: `reddit-buyer-intent` (Reddit search), `reddit-comment` (comments of given posts), `youtube-video-channel` (find videos), `youtube-transcript` (transcripts of given videos), `threads-posts` (Threads search and replies). The server also exposes `get-actor-run`, `get-dataset-items` and `get-key-value-store-record`.
 
 The input and output of each Actor are in `../social-content-research/references/content-contracts.md`; read it before your first call in a conversation.
 

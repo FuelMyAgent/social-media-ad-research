@@ -1,6 +1,6 @@
 {
   "name": "social-media-ad-research",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Research competitors' ads and social content from your AI agent: search the Meta (Facebook and Instagram), TikTok, LinkedIn and Google ad libraries, YouTube videos, channels and transcripts, Instagram's trending Reels, Threads and LinkedIn company posts, Reddit discussions, Google News coverage and link-in-bio pages. Find the longest-running ads, compare creatives and offers, mine pain points and customer language from comments, and export CSV. Pay per result on your Apify account.",
   "author": {
     "name": "FuelMyAgent",
@@ -39,7 +39,7 @@
   "interface": {
     "displayName": "Social Media & Ad Research",
     "shortDescription": "Competitor ads, social posts",
-    "longDescription": "Research competitors' ads and social content from your AI agent: search the Meta (Facebook and Instagram), TikTok, LinkedIn and Google ad libraries, YouTube videos, channels and transcripts, Instagram's trending Reels, Threads and LinkedIn company posts, Reddit discussions, Google News coverage and link-in-bio pages. Find the longest-running ads, compare creatives and offers, mine pain points and customer language from comments, and export CSV. Pay per result on your Apify account. Includes 4 skills (audience-insights, competitor-ad-research, social-content-research, social-research-cost-estimate) and Apify's hosted MCP server limited to Imzlab's Actors. After installing, run `codex mcp login social-research` to sign in to Apify in the browser.",
+    "longDescription": "Research competitors' ads and social content from your AI agent: search the Meta (Facebook and Instagram), TikTok, LinkedIn and Google ad libraries, YouTube videos, channels and transcripts, Instagram's trending Reels, Threads and LinkedIn company posts, Reddit discussions, Google News coverage and link-in-bio pages. Find the longest-running ads, compare creatives and offers, mine pain points and customer language from comments, and export CSV. Pay per result on your Apify account. Includes 4 skills (audience-insights, competitor-ad-research, social-content-research, social-research-cost-estimate) and Apify's hosted MCP server limited to FuelMyAgent's Actors. After installing, run `codex mcp login social-research` to sign in to Apify in the browser.",
     "developerName": "FuelMyAgent",
     "category": "Data & Analytics",
     "capabilities": [
